@@ -45,7 +45,6 @@ install -m 755 gesso ~/.local/bin/
 
 The flags are what get it to 6.4 MB. `go install` above skips them, so it
 produces the larger, dynamically linked build.
-```
 
 ## Usage
 
